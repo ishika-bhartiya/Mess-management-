@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "545427346749",
+    "firebase_url": "https://mess-management-system-fa109-default-rtdb.firebaseio.com",
+    "project_id": "mess-management-system-fa109",
+    "storage_bucket": "mess-management-system-fa109.appspot.com"
+  },
+
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545427346749:android:4fbfa9187e355d3cc0a154",
+        "android_client_info": {
+          "package_name": "com.project.messmanagement"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "545427346749-k57foe64phfb0593s73olh5ctih95mbj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.project.messmanagement",
+            "certificate_hash": "202f5b25e4294ab03a81b7dd4da3adfec813b314"
+          }
+        },
+        {
+          "client_id": "545427346749-oq35h19n5ankfppg3o3c7ejp8j2tqqgi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXm_nnx03euWRWmhOJqCqNMU-HA1QMFoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "545427346749-oq35h19n5ankfppg3o3c7ejp8j2tqqgi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
